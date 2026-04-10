@@ -1,5 +1,8 @@
 # Iran-Israel-US Ceasefire Prediction (09/04/2026)
 
+> **Prediction Tracker**: This run is tracked in the [Geopol Forecasts Index](https://github.com/danielrosehill/Geopol-Forecasts-Index).
+> Accuracy is assessed using the standard rubric as prediction windows close.
+
 An open-sourced forecasting run from [Geopol Forecaster](https://github.com/danielrosehill/Geopol-Forecaster), assessing the durability of the two-week ceasefire announced on 8 April 2026 between Iran, the United States, and Israel.
 
 This repository contains the full report, the seeded prompt, a snapshot of the code at run time, and data visualizations. The purpose is to document the experiment design and demonstrate the convergence between two independent analytical stages.
